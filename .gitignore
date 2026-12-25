@@ -3,3 +3,10 @@
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/ipch
+
+# SSH keys (never commit these)
+/rc-car
+/rc-car.pub
+id_*
+*.pem
+*.key
